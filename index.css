@@ -1,0 +1,68 @@
+*{
+    background-color: blueviolet;
+}
+
+.h1{
+    text-align: center;
+    color: white;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.p1{
+    text-align: center;
+    margin-top: -15px;
+    color: white;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.img1{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 570px;
+    height: 565px;
+}
+
+.div1 {
+    display: flex;
+    justify-content: center; /* Центрирование элементов по горизонтали */
+    gap: 15px; /* Расстояние между элементами */
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.div1 ol {
+    color: white;
+    display: flex; /* Выстраивает элементы в одну строку */
+    justify-content: center; /* Центрирует элементы по горизонтали */
+    gap: 15px; /* Расстояние между элементами */
+    padding: 0; /* Убирает отступы */
+    margin: 0; /* Убирает внешние отступы */
+}
+
+.div1 li {
+    margin: 0 15px; /* Добавляет расстояние между элементами */
+}
+
+.div1 a {
+    text-decoration: none; /* Убирает подчеркивание ссылок */
+    color: white; /* Цвет текста */
+    font-size: 22px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.div2 {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+.div2 a {
+    text-decoration: none; /* Убирает подчеркивание ссылок */
+    color: white; /* Цвет текста */
+    font-size: 22px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.tel {
+    font-size: 25px;
+}
